@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles-registros.css">
+</head>
+<body>
+    <section class="formulario">
+    <h2>Registro de Estudiante</h2>
+
+    <form>
+        <input type="text" placeholder="Nombres" required>
+        <input type="text" placeholder="Apellidos" required>
+        <select required>
+            <option value="">Tipo de documento</option>
+            <option>DNI</option>
+            <option>Pasaporte</option>
+        </select>
+        <input type="text" placeholder="Número de documento" required>
+        <input type="date" placeholder="Fecha de nacimiento">
+        <select required>
+            <option value="">Sexo</option>
+            <option>Masculino</option>
+            <option>Femenino</option>
+        </select>
+
+
+        <input type="text" placeholder="Lugar de nacimiento" required>
+        
+        <!--Contacto-->
+        <h3>Datos de Contacto</h3>
+
+        <input type="text" placeholder="Dirección" required>
+        <input type="text" placeholder="Distrito" required>
+        <input type="text" placeholder="Provincia" required>
+        <input type="text" placeholder="Departamento" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="tex" placeholder="Teléfono" required>
+
+        <!--Apoderado-->
+        <h3>Datos del Apoderado</h3>
+
+        <input type="text" placeholder="Nombre del apoderado" required>
+        <input type="text" placeholder="DNI del apoderado" required>
+        <input type="text" placeholder="Teléfono" required>
+        <input type="email" placeholder="Correo electrónico">
+
+        <select required>
+            <option value="">Relación</option>
+            <option>Padre</option>
+            <option>Madre</option>
+            <option>Tutor</option>
+        </select>
+
+        <!--Datos academicos-->
+        <h3>Datos Académicos</h3>
+
+        <select required>
+            <option value="">Nivel</option>
+            <option>Inicial</option>
+            <option>Primaria</option>
+            <option>Secundaria</option>
+        </select>
+
+        <select required>
+            <option value="">Grado</option>
+            <option>1°</option>
+            <option>2°</option>
+            <option>3°</option>
+            <option>4°</option>
+            <option>5°</option>
+            <option>6°</option>
+        </select>
+
+        <select required>
+            <option value="">Sección</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+        </select>
+
+        <!--Año-->
+        <input type="number" placeholder="Año escolar" required>
+
+        <button type="submit">Registrar Estudiante</button>
+    </form>
+</section>
+</body>
+</html>

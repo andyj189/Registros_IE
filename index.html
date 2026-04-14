@@ -4,23 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>I.E JOSE</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles-index.css">
 </head>
 <body>
 
 <div class="contenedor">
-    <aside class="superior">
+    <div>
+        <aside class="superior">
         <h1 class="ie">I.E JOSE</h1>
-        <div>
-            <button>Ingresar</button>
-            <button>Registrarse</button>
-        </div>
     </aside>
+    </div>
 
+    
     <article>
         <img src="">
+            <h2>Iniciar Sesión</h2>
+            <form>
+                <input type="text" id="usuario" placeholder="Ingresar Usuario" required>
+                <input type="password" id="password" placeholder="Ingresar contraseña" required>
+                
+                <button type="button" onclick="login()">Ingresar</button>
+                <p id="mensaje" style="color:red;"></p>
+            </form>
+
+            <button class="Registro">Registrarse</button>
     </article>
-   
+
+   <script src="js/login.js"></script>
 </div>
 
 </body>
